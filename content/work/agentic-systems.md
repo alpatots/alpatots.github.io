@@ -1,7 +1,7 @@
 ---
 title: Long-Running Agentic Systems
 slug: agentic-systems
-team: Microsoft Superintelligence
+team: Microsoft AI
 period: Jan 2026 – Present
 description: >-
   MLOps tooling and autonomous agent systems supporting AI researchers

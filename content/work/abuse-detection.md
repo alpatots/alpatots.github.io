@@ -12,10 +12,10 @@ featured: true
 ---
 
 Led the AI integrity engineering team in the Responsible AI organization and
-managed a cross-functional squad focused on detecting and counteracting
-malicious actors targeting AI systems on Azure OpenAI. Built detection,
+a cross-functional squad focused on detecting and counteracting malicious
+actors targeting AI systems on Azure OpenAI. Led development of detection,
 investigation, and enforcement tooling that reduced 90th-percentile
 time-to-action from weeks to under 24 hours. Scaled abuse-response operations
-significantly and enabled same-day operational readiness for major model
-launches. These tools enabled teams to discover and counteract many
-large-scale AI security incidents.
+significantly and made onboarding new models to abuse monitoring much faster,
+with coverage ready on time for a major Azure launch. These tools enabled
+teams to discover and counteract many large-scale AI security incidents.

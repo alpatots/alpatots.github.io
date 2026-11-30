@@ -7,8 +7,8 @@ baseUrl = "https://alpatots.github.io"
 [_.globalMeta]
 title = "Sasha Patotski"
 description = "Personal website of Sasha Patotski — engineer and researcher."
-longDescription = "Sasha Patotski is a Member of Technical Staff at Microsoft Superintelligence, building MLOps and autonomous agent systems for AI researchers."
-keywords = ["Sasha Patotski", "machine learning", "AI", "software engineer", "MLOps", "mathematics"]
+longDescription = "Sasha Patotski is a Member of Technical Staff at Microsoft AI, building autonomous agent systems for AI researchers."
+keywords = ["Sasha Patotski", "machine learning", "AI", "software engineer", "mathematics"]
 
 
 [_.projectMeta]
@@ -24,15 +24,14 @@ longDescription = "The page you are looking for does not exist."
 
 [_.hero]
 title = "Sasha Patotski"
-subtitle = "Member of Technical Staff<br />Microsoft Superintelligence"
+subtitle = "Member of Technical Staff<br />Microsoft AI"
 image = "/sasha_patotski.jpg"
-bio = "Building MLOps tooling and autonomous agent systems for Microsoft's AI infrastructure, supporting researchers training Raptor Mini and other frontier models. Prior experience spans ML benchmarking, experimentation infrastructure, and AI integrity engineering. Ph.D. in Mathematics from Cornell University. See the Work and Publications tabs for more."
+bio = "Building autonomous agent systems for Microsoft's AI infrastructure, supporting researchers post-training MAI Code models. Prior experience spans ML benchmarking, experimentation infrastructure, and AI integrity engineering. Ph.D. in Mathematics from Cornell University. See the Work and Publications tabs for more."
 ctaText = "Download Resume"
 ctaUrl = "/sasha_patotski_resume.pdf"
 
 [_.personal]
 name = "Sasha Patotski"
-githubProfile = "https://github.com/alpatots"
 linkedinProfile = "https://www.linkedin.com/in/sasha-patotski/"
 
 [_.texts]

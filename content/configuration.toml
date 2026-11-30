@@ -32,7 +32,6 @@ ctaUrl = "/sasha_patotski_resume.pdf"
 
 [_.personal]
 name = "Sasha Patotski"
-githubProfile = "https://github.com/alpatots"
 linkedinProfile = "https://www.linkedin.com/in/sasha-patotski/"
 
 [_.texts]

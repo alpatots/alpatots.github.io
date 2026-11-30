@@ -18,7 +18,6 @@
     #(
       link("mailto:patotski@outlook.com")[patotski\@outlook.com],
       link("https://alpatots.github.io")[alpatots.github.io],
-      link("https://github.com/alpatots")[github.com/alpatots],
       link("https://linkedin.com/in/sasha-patotski")[linkedin.com/in/sasha-patotski],
     ).map(text.with(fill: accent)).join([ · ])
   ]
